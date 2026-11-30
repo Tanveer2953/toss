@@ -1,114 +1,114 @@
 {
-  "total": 9961381,
-  "heads": 4978697,
-  "tails": 4982684,
+  "total": 9983274,
+  "heads": 4989605,
+  "tails": 4993669,
   "currentStreak": {
-    "type": "T",
-    "count": 2
+    "type": "H",
+    "count": 1
   },
   "maxHeadsStreak": 29,
   "maxTailsStreak": 22,
-  "last_toss_timestamp": 1795977638,
+  "last_toss_timestamp": 1795999531,
   "history": [
     {
-      "id": 9961381,
-      "result": "T",
-      "timestamp": "18:40:37 UTC"
-    },
-    {
-      "id": 9961380,
-      "result": "T",
-      "timestamp": "18:40:36 UTC"
-    },
-    {
-      "id": 9961379,
+      "id": 9983274,
       "result": "H",
-      "timestamp": "18:40:35 UTC"
+      "timestamp": "00:45:30 UTC"
     },
     {
-      "id": 9961378,
+      "id": 9983273,
+      "result": "T",
+      "timestamp": "00:45:29 UTC"
+    },
+    {
+      "id": 9983272,
       "result": "H",
-      "timestamp": "18:40:34 UTC"
+      "timestamp": "00:45:28 UTC"
     },
     {
-      "id": 9961377,
-      "result": "T",
-      "timestamp": "18:40:33 UTC"
-    },
-    {
-      "id": 9961376,
-      "result": "T",
-      "timestamp": "18:40:32 UTC"
-    },
-    {
-      "id": 9961375,
-      "result": "T",
-      "timestamp": "18:40:31 UTC"
-    },
-    {
-      "id": 9961374,
+      "id": 9983271,
       "result": "H",
-      "timestamp": "18:40:30 UTC"
+      "timestamp": "00:45:27 UTC"
     },
     {
-      "id": 9961373,
-      "result": "T",
-      "timestamp": "18:40:29 UTC"
-    },
-    {
-      "id": 9961372,
+      "id": 9983270,
       "result": "H",
-      "timestamp": "18:40:28 UTC"
+      "timestamp": "00:45:26 UTC"
     },
     {
-      "id": 9961371,
+      "id": 9983269,
       "result": "H",
-      "timestamp": "18:40:27 UTC"
+      "timestamp": "00:45:25 UTC"
     },
     {
-      "id": 9961370,
+      "id": 9983268,
       "result": "T",
-      "timestamp": "18:40:26 UTC"
+      "timestamp": "00:45:24 UTC"
     },
     {
-      "id": 9961369,
-      "result": "T",
-      "timestamp": "18:40:25 UTC"
-    },
-    {
-      "id": 9961368,
-      "result": "T",
-      "timestamp": "18:40:24 UTC"
-    },
-    {
-      "id": 9961367,
-      "result": "T",
-      "timestamp": "18:40:23 UTC"
-    },
-    {
-      "id": 9961366,
+      "id": 9983267,
       "result": "H",
-      "timestamp": "18:40:22 UTC"
+      "timestamp": "00:45:23 UTC"
     },
     {
-      "id": 9961365,
+      "id": 9983266,
       "result": "T",
-      "timestamp": "18:40:21 UTC"
+      "timestamp": "00:45:22 UTC"
     },
     {
-      "id": 9961364,
+      "id": 9983265,
       "result": "T",
-      "timestamp": "18:40:20 UTC"
+      "timestamp": "00:45:21 UTC"
     },
     {
-      "id": 9961363,
-      "result": "T",
-      "timestamp": "18:40:19 UTC"
-    },
-    {
-      "id": 9961362,
+      "id": 9983264,
       "result": "H",
-      "timestamp": "18:40:18 UTC"
+      "timestamp": "00:45:20 UTC"
+    },
+    {
+      "id": 9983263,
+      "result": "T",
+      "timestamp": "00:45:19 UTC"
+    },
+    {
+      "id": 9983262,
+      "result": "T",
+      "timestamp": "00:45:18 UTC"
+    },
+    {
+      "id": 9983261,
+      "result": "H",
+      "timestamp": "00:45:17 UTC"
+    },
+    {
+      "id": 9983260,
+      "result": "T",
+      "timestamp": "00:45:16 UTC"
+    },
+    {
+      "id": 9983259,
+      "result": "H",
+      "timestamp": "00:45:15 UTC"
+    },
+    {
+      "id": 9983258,
+      "result": "H",
+      "timestamp": "00:45:14 UTC"
+    },
+    {
+      "id": 9983257,
+      "result": "T",
+      "timestamp": "00:45:13 UTC"
+    },
+    {
+      "id": 9983256,
+      "result": "T",
+      "timestamp": "00:45:12 UTC"
+    },
+    {
+      "id": 9983255,
+      "result": "T",
+      "timestamp": "00:45:11 UTC"
     }
   ]
 }
